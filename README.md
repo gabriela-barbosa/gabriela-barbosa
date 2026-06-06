@@ -19,9 +19,13 @@ Experience in projects for companies such as Mercado Livre, Loggi, OLX, M4U, and
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Nest.js](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
 
+### Currently Working At
+![Mercado Livre](https://img.shields.io/badge/Mercado%20Livre-FFE600?style=for-the-badge&logo=mercadolibre&logoColor=333333)
+
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gabriela-barbosa&show_icons=true&theme=dracula)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gabriela-barbosa&show_icons=true&theme=dracula&count_private=true&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gabriela-barbosa&layout=compact&theme=dracula&hide_border=true)
 
 ## 🚀 Professional Experience
 
