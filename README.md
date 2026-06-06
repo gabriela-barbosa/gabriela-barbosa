@@ -24,8 +24,8 @@ Experience in projects for companies such as Mercado Livre, Loggi, OLX, M4U, and
 
 ## 📊 GitHub Stats
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gabriela-barbosa&show_icons=true&theme=dracula&count_private=true&hide_border=true)](https://github.com/gabriela-barbosa)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gabriela-barbosa&layout=compact&theme=dracula&hide_border=true)](https://github.com/gabriela-barbosa)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gabriela-barbosa&show_icons=true&theme=dracula&count_private=true&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gabriela-barbosa&layout=compact&theme=dracula&hide_border=true)
 
 ## 🚀 Professional Experience
 
