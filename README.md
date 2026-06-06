@@ -24,8 +24,8 @@ Experience in projects for companies such as Mercado Livre, Loggi, OLX, M4U, and
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gabriela-barbosa&show_icons=true&theme=dracula&count_private=true&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gabriela-barbosa&layout=compact&theme=dracula&hide_border=true)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=gabriela-barbosa&show_icons=true&theme=dracula&count_private=true&hide_border=true)](https://github.com/gabriela-barbosa)
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=gabriela-barbosa&layout=compact&theme=dracula&hide_border=true)](https://github.com/gabriela-barbosa)
 
 ## 🚀 Professional Experience
 
@@ -46,11 +46,11 @@ Previously, I worked at companies such as:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gabriela-barbosa-f/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gabrielabarbfreitas@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gabriela-barbosa-portfolio.vercel.app/en)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://gabriela-barbosa-dev.vercel.app/en)
 
 ## 💼 Portfolio
 
-Visit my [online portfolio](https://gabriela-barbosa-portfolio.vercel.app/en) to learn more about my projects!
+Visit my [online portfolio](https://gabriela-barbosa-dev.vercel.app/en) to learn more about my projects!
 
 ---
 
